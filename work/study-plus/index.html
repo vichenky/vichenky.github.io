@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study+ 新飛遊學報名平台｜Vicky Chen</title>
+  <meta name="description" content="為菲律賓遊學學生打造的一站式數位服務平台，整合報名資料、文件提交、合約簽署、付款及行前準備。">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Study+ 新飛遊學報名平台｜Vicky Chen">
+  <meta property="og:description" content="為菲律賓遊學學生打造的一站式數位服務平台，整合報名資料、文件提交、合約簽署、付款及行前準備。">
+  <meta property="og:url" content="https://vichenky.github.io/work/study-plus/">
+  <meta property="og:image" content="https://vichenky.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="wordmark" href="../../"><img src="../../assets/img/logo.png" width="159" height="176" alt="Vicky Chen 首頁"></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span lang="en">more</span><span class="sr-only">（選單）</span></button>
+      <nav id="main-nav" class="main-nav" aria-label="主要導覽">
+        <ul>
+          <li><a href="../../#work">作品</a></li>
+          <li><a href="../../about/">關於我</a></li>
+          <li><a href="../../#contact">聯絡</a></li>
+          <li><a href="../../assets/files/Chi-An-Chen-Vicky-Resume.pdf" target="_blank" rel="noopener">履歷 <span aria-hidden="true">↗</span><span class="sr-only">（PDF，開新分頁）</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <main id="main">
+    <section class="case-hero container" aria-labelledby="case-title">
+      <a class="back-link" href="../../#ux"><span aria-hidden="true">←</span>回產品與體驗設計作品</a>
+      <p class="eyebrow">產品與體驗設計 · 服務體驗／報名平台</p>
+      <h1 id="case-title">從人工服務到自主式數位體驗</h1>
+      <p class="case-name">Study+｜新飛遊學報名平台</p>
+      <p class="case-lead">Study+ 是為菲律賓遊學學生打造的一站式數位服務平台，整合報名資料、文件提交、合約簽署、付款及行前準備，將原本高度依賴人工溝通的服務流程轉化為具備操作引導與進度回饋的數位體驗。</p>
+      <p class="case-lead">本專案同時考量學生的操作體驗、顧問的服務效率及企業內部的跨部門作業需求。</p>
+      <ul class="tags" aria-label="能力標籤"><li>使用者旅程</li><li>流程設計</li><li>互動設計</li></ul>
+      <dl class="meta">
+        <div><dt>專案類型</dt><dd>B2C 服務平台・從 0 到 1</dd></div>
+        <div><dt>角色</dt><dd>UI/UX 設計師（主導整個專案）</dd></div>
+        <div><dt>團隊</dt><dd>企業資訊部、需求方、開發工程師</dd></div>
+        <div><dt>範疇</dt><dd>需求分析、流程設計、資訊架構、互動設計、介面設計、設計系統</dd></div>
+        <div><dt>職責</dt><dd>需求溝通、設計規劃、工程交付、Design QA、階段性測試、產品操作說明</dd></div>
+        <div><dt>工具</dt><dd>Figma、FigJam、Notion</dd></div>
+        <div><dt>公司</dt><dd>新飛 Hsin-Fei International</dd></div>
+        <div><dt>期間</dt><dd>2025.09–2026.01</dd></div>
+        <div><dt>狀態</dt><dd>設計完成，已開發上線</dd></div>
+      </dl>
+      <div class="kpis">
+        <p class="kpi"><span class="kpi__num">30–40<small>分鐘</small></span><span class="kpi__label">每筆成交可減少的顧問作業時間</span></p>
+        <p class="kpi"><span class="kpi__num">0 → 1</span><span class="kpi__label">建立自主式數位服務平台</span></p>
+      </div>
+      <figure class="case-cover">
+        <img src="../../assets/img/studyplus-cover.jpg" width="1600" height="900" alt="Study+ 封面：左邊手機是「選擇新飛感動心扉」歡迎頁，右邊手機是遊學準備清單，列出購買機票、辦理紙本簽證等待辦事項與剩餘天數">
+      </figure>
+    </section>
+
+    <div class="case-layout container">
+      <nav class="toc" aria-label="頁內目錄">
+        <p class="eyebrow">目錄</p>
+        <ol><li><a href="#context"><span>01</span>背景與問題</a></li><li><a href="#requirements"><span>02</span>需求分析</a></li><li><a href="#architecture"><span>03</span>服務系統架構</a></li><li><a href="#strategy"><span>04</span>設計策略</a></li><li><a href="#decisions"><span>05</span>核心設計挑戰</a></li><li><a href="#final"><span>06</span>最終設計</a></li><li><a href="#impact"><span>07</span>成果與專業經驗</a></li></ol>
+      </nav>
+      <div class="case-content">
+
+        <section id="context" class="case-section" aria-labelledby="context-title">
+          <div class="case-section__head">
+            <span class="num" aria-hidden="true">01</span>
+            <h2 id="context-title">專案背景與問題</h2>
+          </div>
+          <div class="case-section__body">
+            <h3 class="case-headline">當服務流程高度依賴人工溝通</h3>
+            <div class="prose">
+              <p>遊學服務涉及報名資料、文件、合約、付款及行前準備等多個階段，且需要顧問與公司內部不同部門共同協作。</p>
+              <p>原有服務流程高度依賴顧問與學生之間的人工溝通。顧問除了提供專業諮詢，也需要反覆說明報名流程、收集資料、確認文件及追蹤付款與準備進度。</p>
+              <p>隨著客戶數量增加，重複性的行政作業也增加了服務成本。</p>
+              <p>因此，企業希望建立一套以學生為中心的自主式報名平台，將可標準化的服務流程數位化，並考量與公司內部 CRM 及資料管理系統的串接需求，減少重複溝通及人工處理成本。</p>
+            </div>
+
+            <h4 class="block-title">核心問題</h4>
+            <ul class="trio">
+              <li><span class="n">01</span><h5>重複性人工溝通</h5><p>顧問需要反覆說明流程、收集資料及追蹤客戶進度。</p></li>
+              <li><span class="n">02</span><h5>資訊與流程分散</h5><p>不同階段的資訊分散於服務過程中，學生需要自行理解與整理。</p></li>
+              <li><span class="n">03</span><h5>跨部門作業複雜</h5><p>報名、付款及資料管理涉及不同角色，需要明確的資訊交接與處理流程。</p></li>
+            </ul>
+
+            <div class="callout">
+              <p class="callout__label">設計提問</p>
+              <p class="callout__text">如何將高度依賴人工溝通的遊學服務轉化為學生能夠自主完成的數位體驗，同時兼顧服務品質、流程彈性與企業營運效率？</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="requirements" class="case-section" aria-labelledby="requirements-title">
+          <div class="case-section__head">
+            <span class="num" aria-hidden="true">02</span>
+            <h2 id="requirements-title">需求分析</h2>
+          </div>
+          <div class="case-section__body">
+            <h3 class="case-headline">不只是學生端的介面，而是跨部門的服務系統</h3>
+            <div class="prose">
+              <p>這個專案雖然以學生端平台為主要設計對象，但每一項操作都涉及企業內部的資料處理與服務流程。</p>
+              <p>因此，在設計前端體驗之前，我先與需求方釐清既有人工服務流程、不同角色的工作內容，以及各項操作與內部系統之間的關係。</p>
+              <p>透過整理學生、顧問及企業端的需求，建立共同的產品目標，避免僅從單一角色的角度規劃功能。</p>
+            </div>
+
+            <h4 class="block-title">利害關係人分析</h4>
+            <ul class="roles">
+              <li class="role role--primary"><p class="role__tag">主要使用者</p><h5>學生</h5><p>理解報名流程、掌握目前進度、提交必要資料、確認付款資訊，並完成出發前的準備事項。</p></li>
+              <li class="role"><p class="role__tag">第一線服務人員</p><h5>遊學顧問</h5><p>取得完整客戶資料、掌握報名與付款進度、處理特殊需求，並減少重複性的行政溝通。</p></li>
+              <li class="role"><p class="role__tag">企業後端作業角色</p><h5>會計部門</h5><p>取得付款相關資訊，配合企業內部的款項確認及帳務處理流程。</p></li>
+              <li class="role"><p class="role__tag">產品與營運管理</p><h5>企業</h5><p>建立一致的服務流程，降低人工處理成本，並兼顧資料完整性、服務品質及後續擴充需求。</p></li>
+            </ul>
+
+            <h4 class="block-title">需求整合</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th scope="col">需求面向</th><th scope="col">設計方向</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">學生自主操作</th><td>建立清楚的流程引導及資訊回饋</td></tr>
+                  <tr><th scope="row">顧問作業效率</th><td>將可標準化的行政作業轉移至平台</td></tr>
+                  <tr><th scope="row">跨部門資訊交接</th><td>釐清付款、文件及報名資訊與內部作業的關係</td></tr>
+                  <tr><th scope="row">資料管理</th><td>考量平台與既有 CRM、資料庫的串接需求</td></tr>
+                  <tr><th scope="row">特殊使用情境</th><td>保留條件式流程與必要的人工服務彈性</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="insight">
+              <p class="insight__label">核心洞察</p>
+              <p class="insight__text">服務數位化並不代表完全取代人工服務，而是重新分配使用者、服務人員與系統之間的任務。</p>
+              <p>將可標準化、重複性的工作交由平台處理，讓顧問能將更多時間投入需要專業判斷與個別協助的服務情境。</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="architecture" class="case-section" aria-labelledby="architecture-title">
+          <div class="case-section__head">
+            <span class="num" aria-hidden="true">03</span>
+            <h2 id="architecture-title">服務系統架構</h2>
+          </div>
+          <div class="case-section__body">
+            <h3 class="case-headline">串聯前端體驗與企業內部作業</h3>
+            <div class="prose">
+              <p>為了讓學生能夠自主完成報名流程，平台不只需要提供操作介面，也必須考量每項操作背後的資料流向、跨部門作業及服務回饋。</p>
+              <p>我將學生端的操作流程與企業內部的服務需求進行對照，釐清不同功能所涉及的角色及系統關係，作為後續流程規劃與工程協作的基礎。</p>
+            </div>
+
+            <h4 class="block-title">服務系統架構</h4>
+            <figure class="figure figure--flow">
+              <div class="arch" role="img" aria-label="服務系統架構概念圖，分四層。第一層學生端：學生／客戶自主完成報名及行前準備。第二層 Study+ 數位平台：報名資料、文件管理、合約簽署、付款管理、行前準備，提供資料提交、流程狀態與操作回饋，和學生雙向互動。第三層企業內部作業：遊學顧問負責客戶資料、服務進度、特殊需求與服務協助；會計部門負責款項確認與內部帳務處理；兩者之間有付款資訊交接。第四層支援系統：CRM 負責客戶資料與服務管理，資料庫負責企業資料儲存，以虛線表示串接需求或待確認的支援關係。">
+                <div class="arch__lane arch__lane--front">
+                  <p class="arch__label"><span>01</span>學生端</p>
+                  <div class="arch__nodes"><div class="arch__node arch__node--solid"><strong>學生／客戶</strong>自主完成報名及行前準備</div></div>
+                </div>
+                <div class="flow-link flow-link--v flow-link--both arch__link" aria-hidden="true"><i></i></div>
+                <div class="arch__lane arch__lane--platform">
+                  <p class="arch__label"><span>02</span>數位平台 Study+</p>
+                  <div class="arch__nodes arch__nodes--five">
+                    <div class="arch__node"><strong>報名資料</strong>填寫與提交</div>
+                    <div class="arch__node"><strong>文件管理</strong>上傳</div>
+                    <div class="arch__node"><strong>合約簽署</strong>確認</div>
+                    <div class="arch__node"><strong>付款管理</strong>付款資訊</div>
+                    <div class="arch__node"><strong>行前準備</strong>任務清單</div>
+                  </div>
+                  <p class="arch__note">資料提交、流程狀態、操作回饋</p>
+                </div>
+                <div class="flow-link flow-link--v flow-link--plain arch__link" aria-hidden="true"><i></i></div>
+                <div class="arch__lane arch__lane--back">
+                  <p class="arch__label"><span>03</span>企業內部作業</p>
+                  <div class="arch__nodes arch__nodes--pair">
+                    <div class="arch__node"><strong>遊學顧問</strong>客戶資料、服務進度、特殊需求、服務協助</div>
+                    <div class="flow-link flow-link--both"><span>付款資訊交接</span><i></i></div>
+                    <div class="arch__node"><strong>會計部門</strong>款項確認、內部帳務處理</div>
+                  </div>
+                </div>
+                <div class="flow-link flow-link--v flow-link--dashed flow-link--plain arch__link" aria-hidden="true"><i></i></div>
+                <div class="arch__lane arch__lane--support">
+                  <p class="arch__label"><span>04</span>支援系統</p>
+                  <div class="arch__nodes arch__nodes--pair">
+                    <div class="arch__node"><strong>CRM</strong>客戶資料與服務管理</div>
+                    <div class="flow-link flow-link--dashed" aria-hidden="true"><i></i></div>
+                    <div class="arch__node"><strong>資料庫</strong>企業資料儲存</div>
+                  </div>
+                  <p class="arch__note">虛線標示串接需求或待確認的支援關係</p>
+                </div>
+              </div>
+              <figcaption class="caption">服務系統架構概念圖，呈現學生端功能與企業內部作業的關係。</figcaption>
+            </figure>
+
+            <h4 class="block-title">跨部門付款作業</h4>
+            <div class="prose">
+              <p>在付款流程中，學生所看到的付款資訊與狀態，不僅是前端介面的設計問題，也涉及顧問與會計部門之間的作業及資訊交接。</p>
+              <p>因此，設計時需要同時考量使用者的操作、企業內部的處理流程，以及不同處理階段應提供的資訊回饋。</p>
+            </div>
+            <figure class="figure figure--flow">
+              <div class="flow-row" role="img" aria-label="付款作業關係概念示意：學生端查看付款資訊、付款並提交相關資訊，交給遊學顧問；遊學顧問掌握付款情況與服務進度，和會計部門雙向交接付款資訊；會計部門負責款項確認及帳務處理，處理結果以虛線對應到付款狀態與後續服務，也就是對應內部處理結果及學生端資訊。">
+                <div class="fc__node"><strong>學生端</strong>查看付款資訊、付款並提交相關資訊</div>
+                <div class="flow-link" aria-hidden="true"><i></i></div>
+                <div class="fc__node"><strong>遊學顧問</strong>掌握付款情況與服務進度</div>
+                <div class="flow-link flow-link--both" aria-hidden="true"><span>付款資訊交接</span><i></i></div>
+                <div class="fc__node"><strong>會計部門</strong>款項確認及帳務處理</div>
+                <div class="flow-link flow-link--dashed" aria-hidden="true"><span>處理結果對應</span><i></i></div>
+                <div class="fc__node fc__node--end"><strong>付款狀態與後續服務</strong>對應內部處理結果及學生端資訊</div>
+              </div>
+              <figcaption class="caption">付款作業關係概念示意。</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="strategy" class="case-section" aria-labelledby="strategy-title">
+          <div class="case-section__head">
+            <span class="num" aria-hidden="true">04</span>
+            <h2 id="strategy-title">設計策略</h2>
+          </div>
+          <div class="case-section__body">
+            <ul class="trio trio--big">
+              <li><span class="n">01</span><h5>流程結構化</h5><p>將複雜的報名資訊與操作拆解為清楚、具彈性的流程。</p></li>
+              <li><span class="n">02</span><h5>資訊透明化</h5><p>建立明確的流程狀態與操作回饋，降低使用者的不確定性。</p></li>
+              <li><span class="n">03</span><h5>資訊任務化</h5><p>將大量服務資訊轉化為具體且可執行的待辦事項。</p></li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="decisions" class="case-section" aria-labelledby="decisions-title">
+          <div class="case-section__head">
+            <span class="num" aria-hidden="true">05</span>
+            <h2 id="decisions-title">核心設計挑戰</h2>
+          </div>
+          <div class="case-section__body">
+
+            <article class="decision challenge">
+              <div class="decision__head on-ink"><span class="eyebrow">挑戰 01</span><h3>在標準化報名流程中保留個別需求的彈性</h3></div>
+              <dl class="decision__rows">
+                <div><dt>問題</dt><dd>遊學報名涉及多種類型的個人資料、健康資訊、證件及文件，且不同學生的年齡、證件準備情況與個別條件，可能影響所需提交的資訊。<br>若所有使用者都採用完全相同的報名流程，可能出現不必要的操作步驟，甚至因暫時無法提供特定資料而影響後續報名。</dd></div>
+                <div><dt>分析</dt><dd>在規劃報名流程時，我除了考量資訊量與填寫順序，也分析資料之間的相依關係、不同使用者條件，以及各項資料的必要性。<br>透過區分共通資料、條件式資料及需要後續補充的資訊，釐清哪些操作應納入標準流程，哪些情況需要提供額外的流程彈性。</dd></div>
+                <div><dt>設計決策</dt><dd>將報名資訊拆分為不同步驟，並依照資料類型與使用情境組織資訊。針對年齡、護照準備情況等差異，規劃對應的欄位需求及條件式操作流程。<br>在維持資料完整性的同時，避免讓不適用的操作阻礙使用者完成其他報名事項。</dd></div>
+              </dl>
+            </article>
+
+            <h4 class="block-title">條件式流程設計</h4>
+            <div class="prose">
+              <p>以護照上傳作為具體案例：尚未取得護照的學生，應如何在不阻礙其他作業的情況下完成必要資訊？</p>
+            </div>
+            <figure class="figure figure--flow">
+              <div class="fc" role="img" aria-label="條件式流程示意：護照資料填寫後，判斷目前是否具備可使用的護照。是：上傳護照，完成所需資料。否：需新辦或補充，提供對應流程引導。兩條路徑都依條件進入後續流程。">
+                <div class="fc__node"><strong>護照資料填寫</strong></div>
+                <div class="fc__arrow" aria-hidden="true"></div>
+                <div class="fc__node fc__node--q"><strong>目前是否具備可使用的護照？</strong></div>
+                <div class="fc__split">
+                  <div class="fc__branch">
+                    <div class="fc__arrow" aria-hidden="true"><span>是</span></div>
+                    <div class="fc__node"><strong>上傳護照</strong>完成所需資料</div>
+                  </div>
+                  <div class="fc__branch">
+                    <div class="fc__arrow" aria-hidden="true"><span>否</span></div>
+                    <div class="fc__node"><strong>需新辦或補充</strong>提供對應流程引導</div>
+                  </div>
+                </div>
+                <div class="fc__merge" aria-hidden="true"></div>
+                <div class="fc__arrow" aria-hidden="true"></div>
+                <div class="fc__node fc__node--end"><strong>依條件進入後續流程</strong></div>
+              </div>
+              <figcaption class="caption">條件式流程示意。證件與簽證辦理有幾項條件需要先釐清，再針對不同狀況分別設計對應的流程。</figcaption>
+            </figure>
+
+            <h4 class="block-title">設計取捨</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th scope="col">方案</th><th scope="col">優點</th><th scope="col">限制</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">系統自動跳過</th><td>減少不必要的操作</td><td>需要明確說明為何跳過及後續如何補件</td></tr>
+                  <tr><th scope="row">使用者手動跳過</th><td>保留操作控制權</td><td>增加操作步驟，可能不清楚是否必須上傳</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="prose">
+              <p>條件式流程的設計不只是減少欄位或操作步驟，而是根據使用者的實際情況提供適當的操作路徑，在資料完整性、操作效率與流程彈性之間取得平衡。</p>
+            </div>
+            <figure class="figure">
+              <ul class="phones phones--6 phones--ui">
+                <li><img src="../../assets/img/studyplus-form-1.png" width="375" height="812" alt="基本資料第 1 步「個人資訊」：姓名、英文名字、出生日期、性別、身分證字號、手機" loading="lazy"><span class="phones__cap">1 個人資訊</span></li>
+                <li><img src="../../assets/img/studyplus-form-2.png" width="375" height="812" alt="基本資料第 2 步「聯絡與居住資訊」：通訊地址等欄位" loading="lazy"><span class="phones__cap">2 聯絡與居住資訊</span></li>
+                <li><img src="../../assets/img/studyplus-form-3.png" width="375" height="812" alt="基本資料第 3 步「婚姻狀況」" loading="lazy"><span class="phones__cap">3 婚姻狀況</span></li>
+                <li><img src="../../assets/img/studyplus-form-4.png" width="375" height="812" alt="基本資料第 4 步「緊急聯絡人」" loading="lazy"><span class="phones__cap">4 緊急聯絡人</span></li>
+                <li><img src="../../assets/img/studyplus-form-5.png" width="375" height="812" alt="基本資料第 5 步「護照相關資料」：護照到期日等欄位" loading="lazy"><span class="phones__cap">5 護照相關資料</span></li>
+                <li><img src="../../assets/img/studyplus-form-6.png" width="375" height="812" alt="基本資料第 6 步「入出境資料」：入境遊學國家日期、回程日期" loading="lazy"><span class="phones__cap">6 入出境資料</span></li>
+              </ul>
+              <figcaption class="caption">完整報名步驟：基本資料分為 6 個步驟，上方進度條標示目前進度。</figcaption>
+            </figure>
+            <figure class="figure">
+              <ul class="phones  phones--ui">
+                <li><img src="../../assets/img/studyplus-passport-1.png" width="375" height="812" alt="上傳護照頁：上傳有頭像的那頁，下方附拍攝範例" loading="lazy"><span class="phones__cap">已有護照：上傳有頭像的那頁</span></li>
+                <li><img src="../../assets/img/studyplus-passport-2.png" width="375" height="812" alt="上傳護照頁勾選「我還沒有護照」，上傳區變為不可用" loading="lazy"><span class="phones__cap">勾選「我還沒有護照」</span></li>
+                <li><img src="../../assets/img/studyplus-passport-3.png" width="375" height="812" alt="提醒視窗：「出發前 6 週要辦好護照喔！」" loading="lazy"><span class="phones__cap">出發前 6 週的辦理提醒</span></li>
+                <li><img src="../../assets/img/studyplus-passport-4.png" width="375" height="812" alt="護照相關資料頁的提醒視窗：護照效期不足六個月將無法登機或入境，請重新辦理護照" loading="lazy"><span class="phones__cap">效期不足六個月的提醒</span></li>
+              </ul>
+              <figcaption class="caption">護照不同情境的介面：依是否已有護照、出發時間與護照效期，提供對應的操作與提醒。</figcaption>
+            </figure>
+
+            <article class="decision challenge">
+              <div class="decision__head on-ink"><span class="eyebrow">挑戰 02</span><h3>降低多階段服務流程中的不確定性</h3></div>
+              <dl class="decision__rows">
+                <div><dt>問題</dt><dd>遊學服務包含文件提交、合約簽署及付款等多個階段，而這些操作並非全部由學生單方面完成，部分流程仍需要企業內部人員進行確認或後續處理。<br>如果介面只呈現操作功能，卻沒有清楚說明目前的處理狀態，使用者可能無法判斷自己是否已完成必要事項，或是否需要進行下一步操作。</dd></div>
+                <div><dt>分析</dt><dd>我將流程拆解為使用者操作、企業內部處理及系統回饋三個層次，考量不同角色在各階段需要取得哪些資訊，以及何時需要進行下一步行動。<br>尤其是文件、合約與付款等重要流程，需要區分使用者已完成操作與企業已完成確認之間的差異。</dd></div>
+                <div><dt>設計決策</dt><dd>在文件、合約及付款流程中加入對應的狀態資訊與操作引導，讓使用者能夠理解目前的處理進度、尚未完成的事項，以及後續需要採取的行動。<br>透過狀態設計串聯使用者操作與企業內部作業，降低因資訊不明確而產生的重複確認與人工溝通需求。</dd></div>
+              </dl>
+            </article>
+
+            <h4 class="block-title">狀態與操作的對應</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th scope="col">狀態</th><th scope="col">意義</th><th scope="col">畫面上的資訊與操作</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">等待接收包裹中</th><td>簽證費用已繳清，等待簽證組收到學生寄出的申請文件</td><td>任務卡片同時顯示「簽證費用已繳費完成」與目前狀態</td></tr>
+                  <tr><th scope="row">簽證辦理中</th><td>簽證組已收到文件，正在辦理</td><td>顯示預估辦理時間（約需 7–14 個工作天）</td></tr>
+                  <tr><th scope="row">簽證已寄回</th><td>簽證辦好並寄回給學生</td><td>顯示寄出日期，並提供「我已收到簽證」按鈕，讓學生確認收件</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="caption">以代辦紙本簽證為例，狀態名稱取自設計稿；電子簽證辦好後改以 email 寄出。</p>
+            <figure class="figure">
+              <ul class="phones  phones--ui">
+                <li><img src="../../assets/img/studyplus-visa-waiting.png" width="375" height="812" alt="遊學準備清單的「辦理紙本簽證」卡片：簽證費用已繳費完成，等待接收包裹中" loading="lazy"><span class="phones__cap">等待接收包裹中</span></li>
+                <li><img src="../../assets/img/studyplus-visa-processing.png" width="375" height="812" alt="「辦理紙本簽證」卡片：簽證辦理中，約需 7–14 個工作天" loading="lazy"><span class="phones__cap">簽證辦理中</span></li>
+                <li><img src="../../assets/img/studyplus-visa-returned.png" width="375" height="812" alt="「辦理紙本簽證」卡片：簽證已寄回並顯示寄出日期，下方是「我已收到簽證」按鈕" loading="lazy"><span class="phones__cap">簽證已寄回，學生按「我已收到簽證」</span></li>
+              </ul>
+            </figure>
+
+            <h4 class="block-title">重要資訊的呈現</h4>
+            <div class="prose">
+              <p>針對合約與付款等涉及重要決策的操作，我將資訊理解與操作引導納入設計考量，讓使用者在執行操作前理解所需資訊，並在完成操作後取得明確回饋。</p>
+              <p>設計目標不只是縮短操作流程，也包括降低資訊不明確所造成的理解負擔。</p>
+            </div>
+            <figure class="figure">
+              <ul class="phones  phones--ui">
+                <li><img src="../../assets/img/studyplus-doc-upload.png" width="375" height="812" alt="護照上傳後的預覽畫面，下方是「確認上傳」按鈕" loading="lazy"><span class="phones__cap">文件提交及回饋</span></li>
+                <li><img src="../../assets/img/studyplus-contract-sign.png" width="375" height="932" alt="線上簽署電子合約：確認合約內容無誤後於下方簽名" loading="lazy"><span class="phones__cap">合約確認與簽署</span></li>
+                <li><img src="../../assets/img/studyplus-pay-info.png" width="375" height="812" alt="訂金付款資訊：上方進度條分為訂金與三成兩階段，顯示付款截止日期、付款幣別與付款金額" loading="lazy"><span class="phones__cap">付款資訊（訂金與三成款）</span></li>
+                <li><img src="../../assets/img/studyplus-pay-done.png" width="375" height="812" alt="付款完成畫面：「你的款項已經安全抵達！別忘了最後還有七成款喔～」" loading="lazy"><span class="phones__cap">付款確認及後續狀態</span></li>
+              </ul>
+            </figure>
+
+            <article class="decision challenge">
+              <div class="decision__head on-ink"><span class="eyebrow">挑戰 03</span><h3>將大量行前資訊轉化為可執行的任務</h3></div>
+              <dl class="decision__rows">
+                <div><dt>問題</dt><dd>遊學前的準備工作包含多種類型的資訊及待完成事項，且不同事項具有不同的重要程度與時間限制。<br>如果僅以文字說明或一般資訊列表呈現，學生仍需要自行整理應完成的事項、判斷優先順序及追蹤準備進度。</dd></div>
+                <div><dt>分析</dt><dd>行前資訊的目的不只是提供知識，更重要的是協助學生完成出發前的準備工作。<br>因此，我從資訊的使用目的出發，考量任務的重要程度、時間限制、完成狀態及使用者需要採取的行動，重新思考資訊的分類與呈現方式。</dd></div>
+                <div><dt>設計決策</dt><dd>將行前準備資訊轉化為結構化的 Checklist，透過任務分類、重要程度、剩餘天數及完成狀態建立資訊層級，讓學生能夠辨識需要優先處理的事項，並自主掌握整體準備進度。</dd></div>
+              </dl>
+            </article>
+
+            <h4 class="block-title">資訊轉譯</h4>
+            <div class="transform">
+              <div class="transform__card"><p class="transform__title">原始行前資訊</p><p>以說明性資訊為主，需要自行閱讀、整理與記憶</p></div>
+              <span class="transform__arrow" aria-hidden="true">→</span>
+              <div class="transform__card transform__card--after"><p class="transform__title">結構化行前 Checklist</p><p>將資訊轉化為具體任務，能直接執行、標記完成並追蹤進度</p></div>
+            </div>
+
+            <h4 class="block-title">任務資訊層級</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th scope="col">資訊層級</th><th scope="col">設計目的</th><th scope="col">呈現示例（非真實數據）</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">重要程度</th><td>協助學生辨識不同事項的優先順序</td><td>緊急／重要／一般</td></tr>
+                  <tr><th scope="row">時間資訊</th><td>建立時間感知，協助安排準備工作</td><td>剩餘 7 天</td></tr>
+                  <tr><th scope="row">任務完成狀態</th><td>明確區分已完成及尚待處理事項</td><td>已完成／待處理</td></tr>
+                  <tr><th scope="row">整體進度</th><td>透過完成數量掌握準備狀況</td><td>6 / 10</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="prose">
+              <p>透過資訊結構與視覺層級的設計，將原本需要使用者自行理解與整理的行前資訊，轉化為具體、可追蹤的任務。</p>
+              <p>讓平台不只是提供資訊的工具，也成為引導學生完成遊學準備的服務媒介。</p>
+            </div>
+            <figure class="figure">
+              <ul class="phones phones--2 phones--ui">
+                <li><img src="../../assets/img/studyplus-checklist.png" width="375" height="812" alt="遊學準備清單：上方顯示完成進度 0/13，可依全部、緊急、重要、一般篩選，每張任務卡片有重要程度標籤與剩餘天數" loading="lazy"><span class="phones__cap">Checklist 完整介面</span></li>
+                <li><img src="../../assets/img/studyplus-task-visa.png" width="375" height="1042" alt="任務詳情「紙本簽證代辦申請」：列出需寄送的 4 樣資料與寄回資料表單" loading="lazy"><span class="phones__cap">任務詳情</span></li>
+              </ul>
+            </figure>
+            <figure class="figure annot">
+              <div class="annot__shot">
+                <img src="../../assets/img/studyplus-checklist.png" width="375" height="812" alt="遊學準備清單畫面，標出重要程度、剩餘天數、完成狀態與整體進度的位置" loading="lazy">
+                <span class="annot__pin" style="--x: 68%; --y: 33.7%;" aria-hidden="true">1</span>
+                <span class="annot__pin" style="--x: 66%; --y: 26.4%;" aria-hidden="true">2</span>
+                <span class="annot__pin" style="--x: 4%; --y: 22.9%;" aria-hidden="true">3</span>
+                <span class="annot__pin" style="--x: 79%; --y: 7.2%;" aria-hidden="true">4</span>
+              </div>
+              <ol class="annot__list">
+                <li><span class="annot__n" aria-hidden="true">1</span><div><strong>重要程度</strong><p>緊急／重要／一般標籤，上方分類可依重要程度篩選</p></div></li>
+                <li><span class="annot__n" aria-hidden="true">2</span><div><strong>時間資訊</strong><p>每項任務的剩餘天數</p></div></li>
+                <li><span class="annot__n" aria-hidden="true">3</span><div><strong>任務完成狀態</strong><p>勾選框區分已完成與待處理事項</p></div></li>
+                <li><span class="annot__n" aria-hidden="true">4</span><div><strong>整體進度</strong><p>已完成數／總數與進度條</p></div></li>
+              </ol>
+              <figcaption class="caption">Checklist 的資訊層級標註。</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="final" class="case-section" aria-labelledby="final-title">
+          <div class="case-section__head">
+            <span class="num" aria-hidden="true">06</span>
+            <h2 id="final-title">最終設計</h2>
+          </div>
+          <div class="case-section__body">
+            <h3 class="case-headline">一站式遊學數位服務平台</h3>
+            <div class="prose">
+              <p>以行動裝置為主要使用情境，整合遊學報名至行前準備的各項服務流程，透過一致的資訊架構、互動規則與視覺語言，建立完整的數位服務體驗。</p>
+            </div>
+            <div class="screens">
+              <article class="screen">
+                <div class="screen__head"><span class="n">01</span><div><h4>報名與資料填寫</h4><p>透過分步式流程、資訊分組及條件式設計，引導學生完成報名所需資料。</p></div></div>
+                <ul class="phones phones--3 phones--ui">
+                  <li><img src="../../assets/img/studyplus-final-form.png" width="375" height="812" alt="填寫中的個人資訊頁，下方有「儲存」與「下一步」" loading="lazy"></li>
+                  <li><img src="../../assets/img/studyplus-final-passport-tip.png" width="375" height="812" alt="護照小提醒視窗：出發前 6 週要辦好護照" loading="lazy"></li>
+                  <li><img src="../../assets/img/studyplus-final-congrats.png" width="375" height="812" alt="基本資料完成畫面：「我還在吃泡麵，你這就填完了？」" loading="lazy"></li>
+                </ul>
+              </article>
+              <article class="screen">
+                <div class="screen__head"><span class="n">02</span><div><h4>文件管理</h4><p>整合文件需求、提交操作及相關狀態資訊。</p></div></div>
+                <ul class="phones phones--3 phones--ui">
+                  <li><img src="../../assets/img/studyplus-final-upload.png" width="375" height="812" alt="學員上傳檔案：請準備好護照、身分證件和機票" loading="lazy"></li>
+                  <li><img src="../../assets/img/studyplus-final-flight.png" width="375" height="812" alt="機票檔案上傳後確認資料是否正確" loading="lazy"></li>
+                  <li><img src="../../assets/img/studyplus-final-upload-done.png" width="375" height="812" alt="上傳完成畫面：「又都傳好了？你根本效率怪物！」" loading="lazy"></li>
+                </ul>
+              </article>
+              <article class="screen">
+                <div class="screen__head"><span class="n">03</span><div><h4>合約確認與簽署</h4><p>將合約資訊與簽署操作整合至數位服務流程。</p></div></div>
+                <ul class="phones phones--3 phones--ui">
+                  <li><img src="../../assets/img/studyplus-final-contract.png" width="375" height="812" alt="線上簽署電子合約的開始頁" loading="lazy"></li>
+                  <li><img src="../../assets/img/studyplus-final-refund.png" width="375" height="812" alt="再次提醒合約退費機制的視窗" loading="lazy"></li>
+                  <li><img src="../../assets/img/studyplus-final-signed.png" width="375" height="812" alt="簽約完成畫面：「簽約完成啦！準備開啟人生新劇本～」" loading="lazy"></li>
+                </ul>
+              </article>
+              <article class="screen">
+                <div class="screen__head"><span class="n">04</span><div><h4>付款管理</h4><p>呈現付款資訊、分期付款需求及相關處理狀態，銜接企業內部的作業流程。</p></div></div>
+                <ul class="phones phones--3 phones--ui">
+                  <li><img src="../../assets/img/studyplus-final-pay-start.png" width="375" height="812" alt="繳交訂金與三成款的開始頁" loading="lazy"></li>
+                  <li><img src="../../assets/img/studyplus-final-pay-method.png" width="375" height="812" alt="輸入匯款資訊：線上轉帳或臨櫃匯款，填寫匯出帳號末 5 碼、匯款金額與日期" loading="lazy"></li>
+                  <li><img src="../../assets/img/studyplus-final-pay-arrived.png" width="375" height="812" alt="付款完成畫面：「你的款項已經安全抵達！」" loading="lazy"></li>
+                </ul>
+              </article>
+              <article class="screen">
+                <div class="screen__head"><span class="n">05</span><div><h4>行前準備</h4><p>透過結構化任務、時間資訊及完成進度，引導學生完成出發前的準備事項。</p></div></div>
+                <ul class="phones phones--3 phones--ui">
+                  <li><img src="../../assets/img/studyplus-final-checklist.png" width="375" height="812" alt="遊學準備清單完成 6/13，列出我的行前說明會時間" loading="lazy"></li>
+                  <li><img src="../../assets/img/studyplus-final-conference.png" width="375" height="812" alt="報名行前說明會：選擇場次與人數" loading="lazy"></li>
+                  <li><img src="../../assets/img/studyplus-final-finished.png" width="375" height="812" alt="全部完成畫面：「終於完成了！準備出國啦～」" loading="lazy"></li>
+                </ul>
+              </article>
+            </div>
+
+            <h4 class="block-title">共通設計規則</h4>
+            <div class="prose">
+              <p>為維持不同服務階段的操作及視覺一致性，我建立共通的設計元件與互動規則，支援表單填寫、步驟導覽、文件上傳、狀態回饋及任務管理等不同使用情境。</p>
+              <p>透過設計元件的標準化，減少重複設計與開發溝通成本，並為後續產品擴充及維護建立基礎。</p>
+            </div>
+            <ul class="trio trio--quad trio--comp">
+              <li><span class="n">01</span><h5>表單與輸入元件</h5><img src="../../assets/img/studyplus-comp-input.png" width="375" height="372" alt="輸入框元件的四種狀態：預設、按下、輸入中、已完成" loading="lazy"><p>輸入框的 4 種狀態</p></li>
+              <li><span class="n">02</span><h5>多步驟流程導覽</h5><img src="../../assets/img/studyplus-comp-progress.png" width="375" height="212" alt="進度條元件：從 1/6 到 6/6 共六種狀態" loading="lazy"><p>進度條 1/6 至 6/6</p></li>
+              <li><span class="n">03</span><h5>狀態與操作回饋</h5><img src="../../assets/img/studyplus-comp-toast.png" width="367" height="465" alt="「儲存成功！」提示元件，四個角色版本" loading="lazy"><p>「儲存成功！」提示，四個角色版本</p></li>
+              <li><span class="n">04</span><h5>任務卡片與完成狀態</h5><img src="../../assets/img/studyplus-comp-checkcard.png" width="359" height="200" alt="任務卡片元件：未完成與已完成兩種狀態" loading="lazy"><p>任務卡片：未完成與已完成</p></li>
+            </ul>
+
+            <h4 class="block-title">設計交付與開發協作</h4>
+            <div class="prose">
+              <p>除了產品介面與互動設計，我也主導需求確認、工程交付、Design QA 及上線前的階段性易用性測試，確認設計需求與實際開發結果的一致性。</p>
+              <p>透過與需求方及工程師的持續溝通，將業務流程、使用情境及互動規則轉化為可執行的產品設計，並依照測試與回饋進行調整。</p>
+              <p>此外，也建立相關產品操作說明，協助內部人員與使用者理解新的數位服務流程。</p>
+            </div>
+            <ol class="chain chain--steps">
+              <li><strong>需求確認與流程釐清</strong></li>
+              <li><strong>設計規格與工程交付</strong></li>
+              <li><strong>實作結果與設計一致性確認</strong></li>
+              <li><strong>上線前階段性測試與調整</strong></li>
+              <li><strong>內外部產品操作說明</strong></li>
+            </ol>
+          </div>
+        </section>
+
+        <section id="impact" class="case-section" aria-labelledby="impact-title">
+          <div class="case-section__head">
+            <span class="num" aria-hidden="true">07</span>
+            <h2 id="impact-title">成果與專業經驗</h2>
+          </div>
+          <div class="case-section__body">
+            <h3 class="case-headline">商業價值</h3>
+            <div class="kpis">
+              <p class="kpi"><span class="kpi__num">30–40<small>分鐘</small></span><span class="kpi__label">每筆成交節省作業時間</span><span class="kpi__note">減少顧問重複說明、資料收集及人工處理的時間成本。</span></p>
+              <p class="kpi"><span class="kpi__num">0 → 1</span><span class="kpi__label">建立自主式數位服務平台</span><span class="kpi__note">將原本分散於人工服務過程中的工作整合至數位產品。</span></p>
+            </div>
+            <div class="prose">
+              <p>透過遊學服務流程的整合與數位化，將原本需要大量人工溝通與行政處理的工作轉化為結構化的操作流程。</p>
+              <p>平台以學生自主操作為核心，同時考量顧問的作業效率及企業內部的資料管理需求，在使用者體驗與企業營運之間建立更具效率的服務模式。</p>
+            </div>
+
+            <h3 class="case-headline">從 0 到 1 的完整數位產品設計經驗</h3>
+            <div class="prose">
+              <p>透過本專案，我累積了從既有人工服務流程出發，進行需求分析、產品流程規劃、互動設計、設計系統建置、工程交付及測試優化的完整實務經驗。</p>
+              <p>除了學生端的使用者體驗，也需要同時考量企業內部的作業流程、跨部門需求及系統限制，將複雜的服務需求轉化為具體且可執行的數位產品設計。</p>
+            </div>
+            <ul class="trio">
+              <li><span class="n">01</span><h5>服務流程數位化</h5><p>將既有人工服務轉化為可標準化、可自主操作的數位流程。</p></li>
+              <li><span class="n">02</span><h5>系統思考與跨部門需求整合</h5><p>理解前端操作、企業內部流程與資料系統之間的關係。</p></li>
+              <li><span class="n">03</span><h5>複雜互動與狀態設計</h5><p>處理條件式流程、例外情境及不同操作階段的資訊回饋。</p></li>
+              <li><span class="n">04</span><h5>資訊轉譯與內容設計</h5><p>將複雜的服務資訊轉化為清晰、具有行動引導的內容。</p></li>
+              <li><span class="n">05</span><h5>跨職能溝通與協作</h5><p>與需求方及工程師釐清需求、互動規則與實作限制。</p></li>
+              <li><span class="n">06</span><h5>端到端產品設計</h5><p>涵蓋需求、設計、交付、QA 及測試優化的完整產品設計經驗。</p></li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+    <div class="container">
+      <a class="case-next on-ink" href="../dashboard/">
+        <span>
+          <span class="eyebrow">下一個專案</span>
+          <span class="title">新飛營運數據儀表板</span>
+        </span>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+      <div class="case-bottom-links">
+        <a class="btn-text" href="../../#ux"><span aria-hidden="true">←</span> 回產品與體驗設計作品</a>
+        <a class="btn-text" href="#main">回到頂端 <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© <span data-year>2026</span> Vicky Chen</span>
+      <a href="mailto:vickychenhere@gmail.com">vickychenhere@gmail.com</a>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/site.js"></script>
+</body>
+</html>

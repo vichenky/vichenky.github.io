@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>新飛營運數據儀表板｜Vicky Chen</title>
+  <meta name="description" content="整合分散的營運數據，透過需求分析、資訊架構與數據視覺化，建立符合不同管理角色及事業部需求的決策工具。">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="新飛營運數據儀表板｜Vicky Chen">
+  <meta property="og:description" content="整合分散的營運數據，透過需求分析、資訊架構與數據視覺化，建立符合不同管理角色及事業部需求的決策工具。">
+  <meta property="og:url" content="https://vichenky.github.io/work/dashboard/">
+  <meta property="og:image" content="https://vichenky.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="wordmark" href="../../"><img src="../../assets/img/logo.png" width="159" height="176" alt="Vicky Chen 首頁"></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span lang="en">more</span><span class="sr-only">（選單）</span></button>
+      <nav id="main-nav" class="main-nav" aria-label="主要導覽">
+        <ul>
+          <li><a href="../../#work">作品</a></li>
+          <li><a href="../../about/">關於我</a></li>
+          <li><a href="../../#contact">聯絡</a></li>
+          <li><a href="../../assets/files/Chi-An-Chen-Vicky-Resume.pdf" target="_blank" rel="noopener">履歷 <span aria-hidden="true">↗</span><span class="sr-only">（PDF，開新分頁）</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="draft-notice" role="note">
+    <div class="container"><strong>版型草稿</strong>期間、狀態與成果數字已確認（2026-12-06）；只剩「閱讀層級」截圖上的三層標註待確認。</div>
+  </div>
+
+  <main id="main">
+    <section class="case-hero container" aria-labelledby="case-title">
+      <a class="back-link" href="../../#ux"><span aria-hidden="true">←</span>回產品與體驗設計作品</a>
+      <p class="eyebrow">產品與體驗設計 · 資訊設計／B2B</p>
+      <h1 id="case-title">從營運數據到決策資訊</h1>
+      <p class="case-name">新飛營運數據儀表板</p>
+      <p class="case-lead">整合分散的營運數據，透過需求分析、資訊架構與數據視覺化，建立符合不同管理角色及事業部需求的決策工具，降低人工資料處理成本，讓資訊更容易取得、理解與應用。</p>
+      <ul class="tags" aria-label="能力標籤"><li>需求分析</li><li>資訊設計</li><li>數據視覺化</li></ul>
+      <dl class="meta">
+        <div><dt>專案類型</dt><dd>B2B 內部系統</dd></div>
+        <div><dt>角色</dt><dd>UI/UX 設計師</dd></div>
+        <div><dt>團隊</dt><dd>企業資訊部、開發工程師</dd></div>
+        <div><dt>範疇</dt><dd>需求分析、資訊架構、互動設計、介面設計</dd></div>
+        <div><dt>方法</dt><dd>訪談、流程分析、需求分析、原型設計</dd></div>
+        <div><dt>工具</dt><dd>Figma、FigJam</dd></div>
+        <div><dt>公司</dt><dd>新飛 Hsin-Fei International</dd></div>
+        <div><dt>期間</dt><dd>2025.07–2025.11</dd></div>
+        <div><dt>狀態</dt><dd>設計完成，已上線</dd></div>
+      </dl>
+      <div class="kpis">
+        <p class="kpi"><span class="kpi__num">30%</span><span class="kpi__label">減少人工資料整理時間</span></p>
+        <p class="kpi"><span class="kpi__num">1<small>小時</small></span><span class="kpi__label">每週節省資料擷取時間</span></p>
+      </div>
+      <figure class="case-cover">
+        <img src="../../assets/img/dashboard-cover.jpg" width="1600" height="900" alt="新飛營運數據儀表板封面：筆電螢幕中的業績達成率儀表板介面">
+      </figure>
+    </section>
+
+    <div class="case-layout container">
+      <nav class="toc" aria-label="頁內目錄">
+        <p class="eyebrow">目錄</p>
+        <ol><li><a href="#context"><span>01</span>背景與問題</a></li><li><a href="#discovery"><span>02</span>需求探索與分析</a></li><li><a href="#ia"><span>03</span>資訊架構</a></li><li><a href="#decisions"><span>04</span>核心設計挑戰</a></li><li><a href="#final"><span>05</span>最終設計</a></li><li><a href="#impact"><span>06</span>成果與反思</a></li></ol>
+      </nav>
+      <div class="case-content">
+
+        <section id="context" class="case-section" aria-labelledby="context-title">
+          <div class="case-section__head">
+            <span class="num" aria-hidden="true">01</span>
+            <h2 id="context-title">專案背景與問題</h2>
+          </div>
+          <div class="case-section__body">
+            <h3 class="case-headline">當數據的取得成本成為營運決策的阻力</h3>
+            <div class="prose">
+              <p>在原有的營運流程中，各事業部需要透過人工擷取、整理與統計資料，才能取得所需的營運資訊。除了耗費人力與時間，管理者也難以即時掌握營運狀況。</p>
+              <p>另一方面，各事業部具有不同的營運模式、管理目標與資訊需求，單一標準化的報表難以完整回應所有使用情境。</p>
+              <p>因此，本專案不只是將人工報表數位化，更需要重新思考資訊如何被組織、呈現與應用，讓數據真正支援日常管理與營運決策。</p>
+            </div>
+
+            <h4 class="block-title">原始流程與設計目標</h4>
+            <div class="ba">
+              <div class="ba__row">
+                <p class="ba__label">改善前<small>人工資料處理</small></p>
+                <ol class="ba__steps"><li>資料擷取</li><li>人工整理</li><li>統計報表</li><li>營運分析</li></ol>
+              </div>
+              <div class="ba__row ba__row--after">
+                <p class="ba__label">改善後<small>自動化資訊取得</small></p>
+                <ol class="ba__steps"><li>數據自動更新</li><li>查閱與決策</li></ol>
+              </div>
+            </div>
+
+            <h4 class="block-title">設計目標</h4>
+            <ul class="trio">
+              <li><span class="n">01</span><h5>降低處理成本</h5><p>減少重複性的人工資料擷取與整理工作。</p></li>
+              <li><span class="n">02</span><h5>提升資訊理解</h5><p>讓管理者快速掌握關鍵數據及營運變化。</p></li>
+              <li><span class="n">03</span><h5>支援管理決策</h5><p>依照不同管理情境，提供具有行動價值的資訊。</p></li>
+            </ul>
+
+            <div class="callout">
+              <p class="callout__label">設計提問</p>
+              <p class="callout__text">如何兼顧不同事業部與管理角色的需求，整合分散的營運數據，降低資料處理成本，並提升資訊取得與決策效率？</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="discovery" class="case-section" aria-labelledby="discovery-title">
+          <div class="case-section__head">
+            <span class="num" aria-hidden="true">02</span>
+            <h2 id="discovery-title">需求探索與分析</h2>
+          </div>
+          <div class="case-section__body">
+            <h3 class="case-headline">使用者想看的數據，不一定是他真正需要的資訊</h3>
+            <div class="prose">
+              <p>在需求訪談與討論過程中，我發現管理者通常會以具體數據提出需求，例如希望查看名單數、成交數或市場成長情況。</p>
+              <p>然而，如果直接將這些需求轉化為圖表，可能只能回答「目前的數字是多少」，卻無法進一步支援管理者的工作。</p>
+              <p>因此，我從使用者提出的需求出發，進一步釐清其背後的管理目的、使用情境與後續行動，作為指標選擇及資訊設計的依據。</p>
+            </div>
+
+            <div class="req-cases">
+              <article class="req">
+                <div class="req__head on-ink"><p class="eyebrow">案例 01</p><h4>名單分配與人力調配</h4></div>
+                <dl>
+                  <div><dt>表面需求</dt><dd>想查看每位顧問當日收到的客戶名單數。</dd></div>
+                  <div><dt>深層目的</dt><dd>掌握顧問之間的名單分配情況，避免工作負荷不均。</dd></div>
+                  <div class="req__out"><dt>設計方向</dt><dd>提供可比較的顧問名單資訊，協助主管辨識分配差異與調整資源。</dd></div>
+                </dl>
+              </article>
+              <article class="req">
+                <div class="req__head on-ink"><p class="eyebrow">案例 02</p><h4>客戶聯繫與案件追蹤</h4></div>
+                <dl>
+                  <div><dt>表面需求</dt><dd>想查看目前尚未聯繫的客戶數量。</dd></div>
+                  <div><dt>深層目的</dt><dd>了解名單處理進度，辨識尚未完成的客戶追蹤工作。</dd></div>
+                  <div class="req__out"><dt>設計方向</dt><dd>強化未聯繫名單的資訊呈現，讓主管掌握需要進一步處理的案件。</dd></div>
+                </dl>
+              </article>
+              <article class="req">
+                <div class="req__head on-ink"><p class="eyebrow">案例 03</p><h4>市場變化與營運判斷</h4></div>
+                <dl>
+                  <div><dt>表面需求</dt><dd>想了解不同國家的市場成長情況。</dd></div>
+                  <div><dt>深層目的</dt><dd>辨識市場需求變化，判斷營運表現是否出現異常或成長機會。</dd></div>
+                  <div class="req__out"><dt>設計方向</dt><dd>建立具有參考意義的比較基準，降低季節性因素造成的判斷偏差。</dd></div>
+                </dl>
+              </article>
+            </div>
+
+            <div class="insight">
+              <p class="insight__label">核心洞察</p>
+              <p class="insight__text">儀表板的價值不取決於呈現多少數據，而在於這些數據能否回答使用者的問題，並支援下一步行動。</p>
+              <p>因此，我將設計重點從「數據展示」轉向「決策支援」，以管理者的資訊需求與決策目的作為後續資訊架構及視覺化設計的依據。</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="ia" class="case-section" aria-labelledby="ia-title">
+          <div class="case-section__head">
+            <span class="num" aria-hidden="true">03</span>
+            <h2 id="ia-title">資訊架構</h2>
+          </div>
+          <div class="case-section__body">
+            <h3 class="case-headline">以管理層級與決策目的組織資訊</h3>
+            <div class="prose">
+              <p>不同管理角色所關注的資訊範圍與細節程度並不相同。</p>
+              <p>公司高層需要掌握整體營運表現與跨品牌比較；事業部主管則需要深入了解所屬品牌的業務狀況；行銷主管的管理範圍橫跨不同事業部，因此需要查閱各品牌的行銷數據。</p>
+              <p>為了兼顧共通架構與差異化需求，我以管理層級、品牌及部門作為資訊組織的基礎，建立由整體概況至詳細資訊的多層級架構。</p>
+            </div>
+
+            <figure class="figure">
+              <div class="ia" role="img" aria-label="資訊架構示意：最上層是公司高層的跨品牌營運總覽，往下分為一般事業部與教育事業部的品牌營運報表；一般事業部有業務、行銷報表，教育事業部有業務、行銷、教務報表；行銷主管跨事業部查閱兩邊的行銷報表。">
+                <div class="ia__node ia__node--top"><small>公司高層</small>跨品牌營運總覽</div>
+                <div class="ia__branches">
+                  <div class="ia__branch">
+                    <div class="ia__node"><small>一般事業部</small>品牌營運報表</div>
+                    <div class="ia__leaves"><span class="ia__leaf">業務</span><span class="ia__leaf ia__leaf--cross">行銷</span></div>
+                  </div>
+                  <div class="ia__branch">
+                    <div class="ia__node"><small>教育事業部</small>品牌營運報表</div>
+                    <div class="ia__leaves"><span class="ia__leaf">業務</span><span class="ia__leaf ia__leaf--cross">行銷</span><span class="ia__leaf">教務</span></div>
+                  </div>
+                </div>
+                <div class="ia__cross"><strong>行銷主管｜跨事業部</strong>查閱各事業部的行銷報表（虛線框）</div>
+              </div>
+              <figcaption class="caption">依照管理層級、品牌及部門組織資訊。此圖為簡化的資訊架構，實際系統包含不同品牌；教育品牌另設教務報表。</figcaption>
+            </figure>
+
+            <h4 class="block-title">三個資訊架構設計原則</h4>
+            <ul class="trio">
+              <li><span class="n">01</span><h5>由整體到細節</h5><p>首頁提供跨品牌營運概況，使用者可再進入特定品牌，查閱更詳細的績效及部門資訊，避免將所有數據集中於單一頁面。</p></li>
+              <li><span class="n">02</span><h5>依照營運情境分類</h5><p>以品牌作為主要導航層級，再依照業務、行銷及教務等工作情境區分資訊，讓使用者依循既有的組織與管理脈絡取得所需數據。</p></li>
+              <li><span class="n">03</span><h5>一致性與彈性的平衡</h5><p>各品牌維持共通的資訊架構與操作方式，同時保留依照不同營運模式調整指標及報表內容的彈性。</p></li>
+            </ul>
+
+            <figure class="shot"><a class="shot__img" href="../../assets/img/dash-nav.jpg" target="_blank" rel="noopener"><img src="../../assets/img/dash-nav.jpg" width="1800" height="604" alt="外語教育品牌 E200 的報表頁上半部：左側直排四個品牌 Logo，上方有業務、行銷、教務三個分頁，下方是名單數、成交率等數據卡" loading="lazy"><span class="sr-only">（開新分頁看大圖）</span></a><figcaption class="caption">側邊欄以品牌 Logo 進入各品牌報表，上方分頁切換業務、行銷與教務（此為外語教育品牌 E200）。</figcaption></figure>
+          </div>
+        </section>
+
+        <section id="decisions" class="case-section" aria-labelledby="decisions-title">
+          <div class="case-section__head">
+            <span class="num" aria-hidden="true">04</span>
+            <h2 id="decisions-title">核心設計挑戰</h2>
+          </div>
+          <div class="case-section__body">
+
+            <article class="decision challenge">
+              <div class="decision__head on-ink"><span class="eyebrow">挑戰 01</span><h3>如何建立具有參考意義的數據比較基準？</h3></div>
+              <dl class="decision__rows">
+                <div><dt>問題</dt><dd>留遊學產業具有明顯的淡旺季差異。如果僅比較相鄰月份的業績或名單數，數據的成長與下降可能反映季節性變化，而不一定代表實際營運表現的改善或衰退。</dd></div>
+                <div><dt>分析</dt><dd>單一數值只能反映當下的狀況，而比較基準會直接影響使用者對數據的解讀。因此，在設計指標時，不只需要考慮數據本身，也需要理解使用者希望透過比較回答什麼問題。</dd></div>
+                <div><dt>設計決策</dt><dd>針對不同的營運觀察目的，提供適合的時間比較基準。除了觀察近期的數據變化，也納入去年同期作為參考，協助管理者在相近的季節性條件下理解市場及營運表現。</dd></div>
+              </dl>
+            </article>
+
+            <figure class="figure">
+              <h4 class="block-title">比較基準視覺化</h4>
+              <div class="compare">
+                <div class="compare__card">
+                  <p class="compare__title">比較方式 A｜與上個月比較</p>
+                  <div class="bars" role="img" aria-label="概念雙柱圖：5 月較低，6 月較高">
+                    <div class="bars__col"><span class="bar" style="--h: 46%"></span><span class="bars__label">5 月</span></div>
+                    <div class="bars__col"><span class="bar bar--now" style="--h: 82%"></span><span class="bars__label">6 月</span></div>
+                  </div>
+                  <dl class="compare__rows">
+                    <div><dt>比較項目</dt><dd>5 月、6 月</dd></div>
+                    <div><dt>主要用途</dt><dd>觀察近期變化</dd></div>
+                    <div><dt>優勢與限制</dt><dd>反映近期變化，但可能受到淡旺季影響</dd></div>
+                  </dl>
+                </div>
+                <div class="compare__card">
+                  <p class="compare__title">比較方式 B｜與去年同期比較</p>
+                  <div class="bars" role="img" aria-label="概念雙柱圖：去年 6 月與今年 6 月接近">
+                    <div class="bars__col"><span class="bar" style="--h: 76%"></span><span class="bars__label">去年 6 月</span></div>
+                    <div class="bars__col"><span class="bar bar--now" style="--h: 82%"></span><span class="bars__label">今年 6 月</span></div>
+                  </div>
+                  <dl class="compare__rows">
+                    <div><dt>比較項目</dt><dd>去年 6 月、今年 6 月</dd></div>
+                    <div><dt>主要用途</dt><dd>觀察相近季節條件下的變化</dd></div>
+                    <div><dt>優勢與限制</dt><dd>提供相近季節條件下的比較基準，但仍可能受到其他營運或市場因素影響</dd></div>
+                  </dl>
+                </div>
+              </div>
+              <p class="legend"><span class="legend__key"></span>參考期<span class="legend__key legend__key--now"></span>當期</p>
+              <figcaption class="caption">比較概念示意，非實際公司營運數據，也不代表當時曾正式進行兩方案測試。</figcaption>
+            </figure>
+
+            <figure class="shot"><a class="shot__img" href="../../assets/img/dash-yoy.png" target="_blank" rel="noopener"><img src="../../assets/img/dash-yoy.png" width="1296" height="427" alt="成交成長數長條圖（近半年月份比較）：7 月到 12 月，每個月 2024 與 2025 的長條並列；左側可切換全部、東南亞、海外" loading="lazy"><span class="sr-only">（開新分頁看大圖）</span></a><figcaption class="caption">成交成長數（近半年月份比較）：2024 與 2025 同月份並列，左側可切換全部、東南亞、海外。</figcaption></figure>
+
+            <div class="insight">
+              <p class="insight__label">設計洞察</p>
+              <p class="insight__text">數據視覺化不只是讓數字變得容易閱讀，也需要提供適當的比較脈絡，協助使用者形成更合理的判斷。</p>
+            </div>
+
+            <article class="decision challenge">
+              <div class="decision__head on-ink"><span class="eyebrow">挑戰 02</span><h3>如何找出真正具有決策價值的指標？</h3></div>
+              <dl class="decision__rows">
+                <div><dt>問題</dt><dd>系統中存在大量可取得的營運數據，但並非所有數據都具有相同的管理價值。若直接依照既有資料設計報表，可能增加資訊量，卻無法有效回應管理者的實際工作需求。</dd></div>
+                <div><dt>分析</dt><dd>我從管理者需要完成的工作及做出的決策出發，反向分析需要哪些資訊作為判斷依據。<br>例如，顧問名單數不只是績效統計，也涉及名單分配；尚未聯繫的客戶數不只是流程數據，也反映需要進一步追蹤的工作。</dd></div>
+                <div><dt>設計決策</dt><dd>將管理目的作為指標規劃的依據，依照使用情境組織相關數據，使管理者能從資訊中辨識需要關注的狀況，而不只是被動閱讀統計結果。</dd></div>
+              </dl>
+            </article>
+
+            <h4 class="block-title">指標規劃邏輯</h4>
+            <ol class="chain">
+              <li><strong>管理目的</strong><span>需要做出什麼決策？</span></li>
+              <li><strong>資訊需求</strong><span>需要知道哪些資訊？</span></li>
+              <li><strong>指標設計</strong><span>如何提供判斷依據？</span></li>
+            </ol>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th scope="col">管理目的</th><th scope="col">資訊需求</th><th scope="col">指標方向</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">調整名單分配</th><td>顧問之間的分配差異</td><td>各顧問名單數</td></tr>
+                  <tr><th scope="row">掌握處理進度</th><td>尚未完成的聯繫工作</td><td>未聯繫名單數</td></tr>
+                  <tr><th scope="row">觀察市場變化</th><td>不同市場的成長表現</td><td>市場數據與同期比較</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="shots">
+              <figure class="shot"><a class="shot__img" href="../../assets/img/dash-consultants.jpg" target="_blank" rel="noopener"><img src="../../assets/img/dash-consultants.jpg" width="1600" height="430" alt="各顧問名單長條圖：每位顧問一根柱子，淺色為名單數、深色為未聯繫數，右上角可切換天、週、月" loading="lazy"><span class="sr-only">（開新分頁看大圖）</span></a><figcaption class="caption">各顧問名單：同時呈現每位顧問的名單數與未聯繫數，可切換天／週／月。</figcaption></figure>
+              <figure class="shot"><a class="shot__img" href="../../assets/img/dash-uncontacted.jpg" target="_blank" rel="noopener"><img src="../../assets/img/dash-uncontacted.jpg" width="1600" height="543" alt="各顧問名單卡片：每張卡列出顧問的名單、成交、未聯繫、成交金額與成交率圓環" loading="lazy"><span class="sr-only">（開新分頁看大圖）</span></a><figcaption class="caption">顧問卡片：名單、成交、未聯繫與成交金額。</figcaption></figure>
+            </div>
+
+            <div class="insight">
+              <p class="insight__label">設計洞察</p>
+              <p class="insight__text">從「有哪些數據可以呈現」轉變為「使用者需要哪些資訊才能做出決策」，讓指標設計回到實際的管理情境。</p>
+            </div>
+
+            <article class="decision challenge">
+              <div class="decision__head on-ink"><span class="eyebrow">挑戰 03</span><h3>如何讓大量營運數據更容易被理解？</h3></div>
+              <dl class="decision__rows">
+                <div><dt>問題</dt><dd>即使數據內容符合使用者需求，若缺乏清楚的視覺層級與資訊組織方式，使用者仍需花費額外時間尋找、比較與理解資訊。</dd></div>
+                <div><dt>分析</dt><dd>不同資訊具有不同的閱讀目的：關鍵績效需要快速辨識、時間變化需要觀察趨勢、不同項目需要進行比較，而詳細數據則需要支援精確查閱。<br>因此，資訊視覺化不應只從圖表樣式出發，而需要考慮數據特性、閱讀任務及資訊優先順序。</dd></div>
+                <div><dt>設計決策</dt><dd>依照資訊的重要程度與使用情境建立視覺層級，並選擇合適的圖表與資訊呈現方式。透過資訊分組、排版、色彩及一致的視覺規則，降低大量數據帶來的閱讀負擔。</dd></div>
+              </dl>
+            </article>
+
+            <h4 class="block-title">從資訊需求出發，選擇視覺表達方式</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th scope="col">閱讀目的</th><th scope="col">視覺方式</th><th scope="col">說明</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">關鍵數值</th><td>KPI 數據卡</td><td>強調核心績效，透過數值大小與比較資訊建立閱讀優先順序。</td></tr>
+                  <tr><th scope="row">項目比較</th><td>長條圖</td><td>透過共同比較基準呈現不同項目的數值差異。</td></tr>
+                  <tr><th scope="row">時間變化</th><td>折線圖</td><td>協助使用者觀察連續時間中的營運趨勢及變化。</td></tr>
+                  <tr><th scope="row">詳細查閱</th><td>資料表格</td><td>保留精確數值及詳細資訊，支援深入分析與查詢。</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="shot-grid">
+              <figure class="shot"><a class="shot__img" href="../../assets/img/dash-kpi.jpg" target="_blank" rel="noopener"><img src="../../assets/img/dash-kpi.jpg" width="1200" height="554" alt="KPI 數據卡：名單數 150、成交數 30 與距離目標的數字，旁邊是整體成交率 18% 的圓環圖" loading="lazy"><span class="sr-only">（開新分頁看大圖）</span></a><figcaption class="caption">KPI 數據卡：名單數、成交數與距離目標</figcaption></figure>
+              <figure class="shot"><a class="shot__img" href="../../assets/img/dash-bar.jpg" target="_blank" rel="noopener"><img src="../../assets/img/dash-bar.jpg" width="1200" height="584" alt="名單來源比較長條圖：Google 搜尋、親友介紹、Instagram 等管道的成交數、名單數與成交率" loading="lazy"><span class="sr-only">（開新分頁看大圖）</span></a><figcaption class="caption">長條圖：名單來源比較</figcaption></figure>
+              <figure class="shot"><a class="shot__img" href="../../assets/img/dash-line.jpg" target="_blank" rel="noopener"><img src="../../assets/img/dash-line.jpg" width="1200" height="584" alt="區域成長趨勢折線圖：2024 年 9 月到 2025 年 7 月，菲律賓三個城市的名單數變化" loading="lazy"><span class="sr-only">（開新分頁看大圖）</span></a><figcaption class="caption">折線圖：區域成長趨勢</figcaption></figure>
+              <figure class="shot"><a class="shot__img" href="../../assets/img/dash-table.jpg" target="_blank" rel="noopener"><img src="../../assets/img/dash-table.jpg" width="1200" height="890" alt="需要關愛的顧問表格：顧問、成交數、合約金額與成交率" loading="lazy"><span class="sr-only">（開新分頁看大圖）</span></a><figcaption class="caption">資料表格：需要關愛的顧問</figcaption></figure>
+            </div>
+
+            <h4 class="block-title">視覺層級</h4>
+            <div class="prose">
+              <p>透過由概況到細節的資訊配置，讓使用者先掌握整體表現，再進一步觀察變化、比較差異與查閱詳細數據。</p>
+              <p>視覺層級不只是美觀上的安排，更是在引導使用者的閱讀順序，讓不同類型的資訊在適當的時機被注意與理解。</p>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th scope="col">閱讀層級</th><th scope="col">內容</th><th scope="col">目的</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">第一層</th><td>核心績效</td><td>快速掌握整體狀況</td></tr>
+                  <tr><th scope="row">第二層</th><td>比較與趨勢</td><td>觀察變化與差異</td></tr>
+                  <tr><th scope="row">第三層</th><td>詳細數據</td><td>支援進一步查閱</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <figure class="shot shot--annotated"><div class="shot__frame"><a class="shot__img" href="../../assets/img/dash-e100.jpg" target="_blank" rel="noopener"><img src="../../assets/img/dash-e100.jpg" width="1800" height="1745" alt="留遊學品牌 E100 的業務報表完整畫面，由上而下標出三個閱讀層級：第一層是名單數、成交數與成交率；第二層是各顧問名單、名單來源比較與區域成長趨勢；第三層是需要關愛的顧問表格與菲律賓各城市數據" loading="lazy"><span class="sr-only">（開新分頁看大圖）</span></a><span class="zone" style="--t: 6.6%; --h: 17%" aria-hidden="true"><span>第一層　核心績效</span></span><span class="zone" style="--t: 24.3%; --h: 48.6%" aria-hidden="true"><span>第二層　比較與趨勢</span></span><span class="zone" style="--t: 73.8%; --h: 24.1%" aria-hidden="true"><span>第三層　詳細數據</span></span></div><figcaption class="caption">留遊學品牌 E100 的業務報表，由上而下對應三個閱讀層級。<span class="todo-inline">待確認：層級標註是否符合當時的設計意圖</span></figcaption></figure>
+
+            <div class="insight">
+              <p class="insight__label">設計洞察</p>
+              <p class="insight__text">好的資訊視覺化不只是呈現清楚的圖表，更需要思考使用者應該先看到什麼、接著理解什麼，以及如何取得進一步的資訊。</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="final" class="case-section" aria-labelledby="final-title">
+          <div class="case-section__head">
+            <span class="num" aria-hidden="true">05</span>
+            <h2 id="final-title">最終設計</h2>
+          </div>
+          <div class="case-section__body">
+            <h3 class="case-headline">從整體營運概況到個別管理需求</h3>
+            <div class="prose">
+              <p>最終設計將分散的營運資訊整合至共通的儀表板架構，依照不同品牌、部門與管理目的配置資訊，讓使用者能從整體概況進入詳細報表，取得符合自身工作情境的數據。</p>
+            </div>
+
+            <div class="screens">
+              <article class="screen">
+                <div class="screen__head"><span class="n">01</span><div><h4>跨品牌營運總覽</h4><p>整合各品牌的核心營運資訊，協助公司高層掌握整體表現及跨事業部的營運差異。</p></div></div>
+                <figure class="shot"><a class="shot__img" href="../../assets/img/dash-overview.jpg" target="_blank" rel="noopener"><img src="../../assets/img/dash-overview.jpg" width="1800" height="1350" alt="跨品牌營運總覽：最上方是全公司距離目標達成率的進度條，下面四張卡片是 E100 留遊學、E200 外語教育、E300 語言學校、B100 咖啡的達成率半圓儀表與各通路數據" loading="lazy"><span class="sr-only">（開新分頁看大圖）</span></a><figcaption class="caption">E100 留遊學、E200 外語教育、E300 語言學校、B100 咖啡四個品牌的達成率與通路數據。</figcaption></figure>
+              </article>
+              <article class="screen">
+                <div class="screen__head"><span class="n">02</span><div><h4>業務與顧問績效分析</h4><p>呈現業務績效、顧問名單分配及客戶處理狀況，支援事業部主管的日常管理與資源調配。</p></div></div>
+                <figure class="shot"><a class="shot__img" href="../../assets/img/dash-sales.jpg" target="_blank" rel="noopener"><img src="../../assets/img/dash-sales.jpg" width="1800" height="1451" alt="外語教育品牌 E200 的業務分頁：整體與線上、實體的名單數、成交數與成交率，名單來源比較、興趣語言氣泡圖，以及各顧問名單卡片" loading="lazy"><span class="sr-only">（開新分頁看大圖）</span></a><figcaption class="caption">外語教育品牌 E200 的業務分頁。</figcaption></figure>
+              </article>
+              <article class="screen">
+                <div class="screen__head"><span class="n">03</span><div><h4>行銷成效與市場分析</h4><p>依照各品牌的行銷需求呈現相關營運指標，協助行銷主管掌握不同市場的表現與變化。</p></div></div>
+                <figure class="shot shot--tall"><a class="shot__img" href="../../assets/img/dash-marketing.jpg" target="_blank" rel="noopener"><img src="../../assets/img/dash-marketing.jpg" width="1322" height="1800" alt="行銷分頁：總費用、名單總數、平均 CPA、成交數、成交率五張數據卡，各管道名單與成交數長條圖，以及各管道費用、名單數、CPA、成交率表格" loading="lazy"><span class="sr-only">（開新分頁看大圖）</span></a><figcaption class="caption">留遊學品牌 E100 的行銷分頁：行銷管道費用與名單成效。</figcaption></figure>
+              </article>
+              <article class="screen">
+                <div class="screen__head"><span class="n">04</span><div><h4>差異化部門報表</h4><p>保留共通的資訊結構與介面規則，同時因應教育品牌的教務需求，提供符合不同部門營運情境的報表內容。</p></div></div>
+                <figure class="shot"><a class="shot__img" href="../../assets/img/dash-education.jpg" target="_blank" rel="noopener"><img src="../../assets/img/dash-education.jpg" width="1800" height="916" alt="外語教育品牌 E200 的教務分頁：老師離尖峰排課率表格，以及線上與實體老師的平均堂數、平均單堂價表格" loading="lazy"><span class="sr-only">（開新分頁看大圖）</span></a><figcaption class="caption">外語教育品牌 E200 的教務分頁：老師排課率與堂數。</figcaption></figure>
+              </article>
+            </div>
+
+            <h4 class="block-title">設計一致性</h4>
+            <div class="prose">
+              <p>為了因應不同品牌及部門的報表需求，我建立共通的資訊呈現方式與介面規則，包含數據卡片、圖表、表格、篩選功能及資訊分組。</p>
+              <p>在維持操作與視覺一致性的同時，讓各報表能依照實際營運需求調整內容，為後續功能擴充及介面維護保留彈性。</p>
+            </div>
+            <figure class="shot"><a class="shot__img" href="../../assets/img/dash-filters.png" target="_blank" rel="noopener"><img src="../../assets/img/dash-filters.png" width="1408" height="740" alt="篩選元件：地區條件的多層展開選單（全部、東南亞、海外，再展開到國家與語系），以及開始日期、結束日期的日曆選擇器" loading="lazy"><span class="sr-only">（開新分頁看大圖）</span></a><figcaption class="caption">共通篩選元件：地區條件的多層展開選單，以及開始／結束日期的日曆選擇器。</figcaption></figure>
+          </div>
+        </section>
+
+        <section id="impact" class="case-section" aria-labelledby="impact-title">
+          <div class="case-section__head">
+            <span class="num" aria-hidden="true">06</span>
+            <h2 id="impact-title">成果與反思</h2>
+          </div>
+          <div class="case-section__body">
+            <h3 class="case-headline">專案成果</h3>
+            <div class="kpis">
+              <p class="kpi"><span class="kpi__num">−30%</span><span class="kpi__label">人工資料整理時間</span><span class="kpi__note">減少重複性的人工資料處理工作。</span></p>
+              <p class="kpi"><span class="kpi__num">1<small>小時</small></span><span class="kpi__label">每週資料擷取時間節省</span><span class="kpi__note">降低日常取得營運資訊的時間成本。</span></p>
+            </div>
+            <div class="prose">
+              <p>透過營運資訊的整合與自動化呈現，將原本需要人工擷取與整理的工作轉化為可直接查閱的資訊，降低資料處理成本，並讓管理者能更即時地掌握營運表現。</p>
+              <p>除了工作效率的改善，本專案也建立了共通的資訊架構與報表設計規則，讓不同事業部能在一致的系統架構下，保留符合自身需求的營運資訊。</p>
+            </div>
+
+            <h4 class="block-title">設計反思</h4>
+            <div class="reflection">
+              <h5>從設計介面到設計資訊的理解方式</h5>
+              <div class="prose">
+                <p>這個專案讓我重新思考資訊設計的價值。</p>
+                <p>過去，我較著重於如何將資訊清楚地呈現在介面上；但在設計營運儀表板的過程中，我發現真正困難的問題並不是如何呈現數據，而是如何判斷哪些資訊值得呈現、建立適當的比較脈絡，以及理解使用者會如何解讀這些資訊。</p>
+                <p>這也讓我意識到，使用者體驗不只發生在操作介面的過程中，也包含資訊理解、認知判斷與決策的過程。</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <div class="container">
+      <a class="case-next on-ink" href="../lumo/">
+        <span>
+          <span class="eyebrow">下一個專案</span>
+          <span class="title">LUMO｜找到與你頻率相符的星球夥伴</span>
+        </span>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+      <div class="case-bottom-links">
+        <a class="btn-text" href="../../#ux"><span aria-hidden="true">←</span> 回產品與體驗設計作品</a>
+        <a class="btn-text" href="#main">回到頂端 <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© <span data-year>2026</span> Vicky Chen</span>
+      <a href="mailto:vickychenhere@gmail.com">vickychenhere@gmail.com</a>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/site.js"></script>
+</body>
+</html>
